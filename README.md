@@ -23,6 +23,7 @@ Open the local URL printed by Vite. For later sessions, run `npm run dev` or `np
 | --- | --- |
 | `npm test` | Run the decoder, reference and batch tests with Vitest |
 | `npm run test:browser` | Build and check interactions and accessibility with an installed Google Chrome |
+| `npm run test:browser:demo` | Run the same checks in a visible browser with pauses for a walkthrough. The window closes automatically. |
 | `npm run typecheck` | Check the TypeScript source and Vite configuration |
 | `npm run build` | Type-check and generate the production site in `dist/` |
 | `npm run preview` | Serve the most recent production build locally |
