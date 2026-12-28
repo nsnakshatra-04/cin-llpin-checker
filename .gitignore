@@ -1,0 +1,12 @@
+node_modules/
+dist/
+cin-checker-pages.zip
+.vite/
+.wrangler/
+*.tsbuildinfo
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db

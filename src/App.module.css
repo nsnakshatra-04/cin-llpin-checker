@@ -1,0 +1,82 @@
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(320px, 32%);
+  gap: clamp(36px, 7vw, 108px);
+  align-items: start;
+  padding: clamp(32px, 4vw, 54px) 0 40px;
+}
+.hero section { min-width: 0; }
+.tag {
+  background: #fff7ee;
+  color: #9c4907;
+  border: 1px solid #f6e2d2;
+  border-radius: 20px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 12px;
+  font-size: 12px;
+  font-weight: 500;
+}
+.tag::before { content: ''; border-radius: 50%; background: #e77600; width: 6px; height: 6px; }
+.hero h1 {
+  font-size: clamp(30px, 2.6vw, 38px);
+  line-height: 1.16;
+  letter-spacing: -.045em;
+  margin: 14px 0 15px;
+  font-weight: 650;
+}
+.hero h1 span { color: var(--brand); white-space: nowrap; }
+.intro { color: #465466; font-size: 16px; line-height: 1.6; max-width: 640px; }
+.label, .actions { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.label { margin: 19px 0 4px; font-size: 14px; font-weight: 600; }
+.label button { color: var(--purple); min-height: 34px; }
+.label button:hover { text-decoration: underline; }
+.label svg { margin-left: 2px; }
+.box { border: 1px solid #bfc9d5; border-radius: 15px; box-shadow: var(--shadow); overflow: hidden; }
+.box:focus-within { border-color: #c04ade; box-shadow: 0 0 0 3px var(--tint); }
+.box textarea {
+  width: 100%;
+  display: block;
+  padding: 14px 16px;
+  font: 16px/1.6 var(--mono);
+  resize: vertical;
+  min-height: 110px;
+  border: none;
+  outline: none;
+}
+.box textarea::placeholder { color: #717b8a; opacity: 1; }
+.actions {
+  padding: 9px 10px 9px 16px;
+  background: #fafbfc;
+  border-top: 1px solid #e9ecf0;
+  font-size: 13px;
+  color: var(--muted);
+}
+.actions .primary {
+  border-radius: 7px;
+  padding: 0 20px;
+  min-height: 42px;
+  font-size: 15px;
+  font-weight: 650;
+  background: #994ba9;
+  color: white;
+}
+.actions .primary:enabled:hover { background: var(--purple); color: white; }
+.primary:disabled { background: #aa78b3; }
+.note { margin-top: 12px; display: flex; align-items: start; gap: 6px; font-size: 13px; color: var(--muted); }
+.note svg { margin-top: 2px; }
+.progress { color: var(--purple); }
+.srOnly { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.footer { border-top: 1px solid var(--border); text-align: center; color: var(--muted); font-size: 13px; padding: 20px var(--gutter); }
+@media (max-width: 850px) {
+  .hero { display: block; padding: 28px 0; }
+  .intro { font-size: 15px; }
+  .label button { min-height: 44px; }
+}
+@media (max-width: 520px) {
+  .actions { flex-direction: column; align-items: stretch; padding: 10px; }
+  .actions .primary { min-height: 46px; }
+  .box textarea { padding: 12px; }
+  .label { margin-top: 12px; font-size: 13px; }
+}

@@ -1,0 +1,33 @@
+.card {
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  padding: 20px;
+  font-size: 14px;
+}
+.card h2 { text-transform: uppercase; font-size: 12px; letter-spacing: .09em; color: var(--muted); }
+.valid {
+  margin: 12px 0 18px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #097244;
+  background: #edfcf4;
+  border: 1px solid #a6efc7;
+  padding: 11px 14px;
+  border-radius: 7px;
+  font-weight: 650;
+}
+.card code { font-size: 17px; font-weight: 600; letter-spacing: .02em; }
+.card dl { margin: 8px 0 14px; }
+.card dl div {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  border-bottom: 1px solid #edf0f4;
+  padding: 11px 0;
+}
+.card dt, .card p { color: var(--muted); }
+.card dd { font-weight: 600; text-align: right; }
+.card p { font-size: 13px; }
+@media (max-width: 850px) { .card { display: none; } }
